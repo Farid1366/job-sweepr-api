@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="JobSweepr.API/JobSweepr.API.csproj" />
+  <Project Path="JobSweepr.Application/JobSweepr.Application.csproj" />
+  <Project Path="JobSweepr.Database/JobSweepr.Database.sqlproj" Type="42ea0dbd-9cf1-443e-919e-be9c484e4577" Id="ff7e277d-920f-43ab-a1c3-9dca2936f7e2" />
+  <Project Path="JobSweepr.Domain/JobSweepr.Domain.csproj" />
+  <Project Path="JobSweepr.Infrastructure/JobSweepr.Infrastructure.csproj" />
+  <Project Path="JobSweepr.Tests/JobSweepr.Tests.csproj" />
+</Solution>

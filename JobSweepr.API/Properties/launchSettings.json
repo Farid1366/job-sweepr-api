@@ -1,0 +1,19 @@
+{
+  "profiles": {
+    "JobSweepr.API": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "http://127.0.0.1:5284"
+    },
+    "http": {
+      "commandName": "Project",
+      "applicationUrl": "http://127.0.0.1:5284",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}

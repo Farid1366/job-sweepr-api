@@ -1,0 +1,8 @@
+{
+  "name": "jobsweepr-local-sql",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "mssql": "12.8.4"
+  }
+}

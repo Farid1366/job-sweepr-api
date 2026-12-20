@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <Content Remove="SqlDriver/node_modules/**/*" />
+    <None Update="SqlDriver/sql.cjs" CopyToPublishDirectory="PreserveNewest" />
+    <None Remove="SqlDriver/node_modules/**/*" />
+    <Content Update="wwwroot/**/*" CopyToPublishDirectory="Never" />
+    <Content Remove="*.db;*.db-wal;*.db-shm;appsettings.Local.json;appsettings.Development.json" />
+    <ProjectReference Include="../JobSweepr.Application/JobSweepr.Application.csproj" />
+    <ProjectReference Include="../JobSweepr.Infrastructure/JobSweepr.Infrastructure.csproj" />
+    <PackageReference Include="Serilog.AspNetCore" Version="10.0.0" />
+  </ItemGroup>
+</Project>
